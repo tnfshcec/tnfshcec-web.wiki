@@ -5,6 +5,15 @@ Create an issue, describing what the feature / bug is. The more specific the bet
 ## General Pull Request guide
 
 1. [Fork](https://github.com/tnfshcec/tnfshcec-web/fork) the project, or open new branch.
+    
+    Branch naming conventions:
+    
+    | Prefix  | Description               |
+    |---------|---------------------------|
+    | feat/*  | for adding a **feature**. |
+    | fix/*   | for fixing a bug.         |
+    | chore/* | for adding / making a change that does not affect the features. |
+
 2. Address one (or more) of the [issues](https://github.com/tnfshcec/tnfshcec-web/issues), or do the changes you want.
     - It is advised to work on one feature (fix) at a time.
 3. Submit a **Draft PR** to branch `main` once you got something committed (as early as possible?)
